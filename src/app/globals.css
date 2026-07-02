@@ -1,26 +1,43 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-cream: #f2ead9;
+  --color-ink: #1c1917;
+  --color-purple: #6a2fb0;
+  --color-purple-dark: #4b1f80;
+  --color-gold: #f4b400;
+  --color-blue: #2f6fe4;
+  --color-paper: #ece2cd;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-cream: var(--color-cream);
+  --color-ink: var(--color-ink);
+  --color-purple: var(--color-purple);
+  --color-purple-dark: var(--color-purple-dark);
+  --color-gold: var(--color-gold);
+  --color-blue: var(--color-blue);
+  --color-paper: var(--color-paper);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-script: var(--font-script);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px var(--color-ink);
+}
+
+.halftone-burst {
+  background-image: radial-gradient(
+    circle,
+    var(--color-purple) 1.4px,
+    transparent 1.4px
+  );
+  background-size: 10px 10px;
 }

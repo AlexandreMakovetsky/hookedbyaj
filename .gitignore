@@ -36,6 +36,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local design/source assets — not part of deployable code
+/source-assets/
+/design reference/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
