@@ -1,0 +1,10 @@
+run = "npm start"
+entrypoint = "src/app/page.tsx"
+
+[deployment]
+run = ["sh", "-c", "npm run build && npm start"]
+build = ["sh", "-c", "npm run build"]
+
+[[ports]]
+localPort = 3000
+externalPort = 80
